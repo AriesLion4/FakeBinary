@@ -47,6 +47,7 @@ public class FakeBinary
 			{
 			
 				System.out.println("Hello!, type out any length of numbers and I will print it back out in binary!");
+				System.out.println("Good eveneing");
 				 stringnumber = userStringInput.nextLine();
 			}
 
